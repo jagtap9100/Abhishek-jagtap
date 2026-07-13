@@ -14,6 +14,9 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Abhishek Jagtap | Full Stack React & Next.js Developer",
+  icons: {
+    icon: "/logo.jpg",
+  },
   description:
     "Portfolio of Abhishek Jagtap, Full Stack Developer with 3 years of experience specializing in React, Next.js, Node.js, Express, MongoDB, and secure API integrations.",
 };
